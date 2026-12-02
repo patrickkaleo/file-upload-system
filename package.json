@@ -1,0 +1,28 @@
+{
+  "name": "file-upload-system",
+  "version": "1.0.0",
+  "description": "\"# file-upload-system\"",
+  "main": "index.js",
+  "scripts": {
+    "dev": "nodemon server.js",
+    "start": "node server.js"
+  },
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/patrickkaleo/file-upload-system.git"
+  },
+  "keywords": [],
+  "type": "module",
+  "bugs": {
+    "url": "https://github.com/patrickkaleo/file-upload-system/issues"
+  },
+  "homepage": "https://github.com/patrickkaleo/file-upload-system#readme",
+  "dependencies": {
+    "ejs": "^7.0.2",
+    "express": "^5.3.0",
+    "multer": "^2.5.0"
+  },
+  "devDependencies": {
+    "nodemon": "^3.1.14"
+  }
+}
